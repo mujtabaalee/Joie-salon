@@ -10,7 +10,7 @@ const Hero = () => {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?q=80&w=2070&auto=format&fit=crop"
+          src="/images/hero_bg.png"
           alt="Joie Salon Interior"
           fill
           className="object-cover brightness-[0.7] transform scale-105"

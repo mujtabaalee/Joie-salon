@@ -1,0 +1,62 @@
+
+> joie-salon@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.35
+
+   Creating an optimized production build ...
+Failed to compile.
+
+src\app\layout.tsx
+An error occurred in `next/font`.
+
+Error: Cannot find native binding. npm has a bug related to optional dependencies (https://github.com/npm/cli/issues/4828). Please try `npm i` again after removing both package-lock.json and node_modules directory.
+    at Object.<anonymous> (E:\client websites\joie-salon\node_modules\@tailwindcss\oxide\index.js:559:11)
+    at Module._compile (node:internal/modules/cjs/loader:1364:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1422:10)
+    at Module.load (node:internal/modules/cjs/loader:1203:32)
+    at Module._load (node:internal/modules/cjs/loader:1019:12)
+    at Module.require (node:internal/modules/cjs/loader:1231:19)
+    at mod.require (E:\client websites\joie-salon\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:177:18)
+    at Object.<anonymous> (E:\client websites\joie-salon\node_modules\@tailwindcss\postcss\dist\index.js:1:1406)
+    at Module._compile (node:internal/modules/cjs/loader:1364:14)
+
+src\app\layout.tsx
+An error occurred in `next/font`.
+
+Error: Cannot find native binding. npm has a bug related to optional dependencies (https://github.com/npm/cli/issues/4828). Please try `npm i` again after removing both package-lock.json and node_modules directory.
+    at Object.<anonymous> (E:\client websites\joie-salon\node_modules\@tailwindcss\oxide\index.js:559:11)
+    at Module._compile (node:internal/modules/cjs/loader:1364:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1422:10)
+    at Module.load (node:internal/modules/cjs/loader:1203:32)
+    at Module._load (node:internal/modules/cjs/loader:1019:12)
+    at Module.require (node:internal/modules/cjs/loader:1231:19)
+    at mod.require (E:\client websites\joie-salon\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:177:18)
+    at Object.<anonymous> (E:\client websites\joie-salon\node_modules\@tailwindcss\postcss\dist\index.js:1:1406)
+    at Module._compile (node:internal/modules/cjs/loader:1364:14)
+
+./src/app/page.tsx
+Module not found: Can't resolve 'framer-motion'
+
+https://nextjs.org/docs/messages/module-not-found
+
+./src/components/Booking.tsx
+Module not found: Can't resolve 'framer-motion'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/app/page.tsx
+
+./src/components/Booking.tsx
+Module not found: Can't resolve 'lucide-react'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/app/page.tsx
+
+
+> Build failed because of webpack errors

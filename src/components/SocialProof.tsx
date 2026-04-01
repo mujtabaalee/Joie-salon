@@ -87,12 +87,12 @@ const SocialProof = () => {
                 className="aspect-square relative overflow-hidden rounded-xl bg-ivory/10 group grayscale hover:grayscale-0 transition-all duration-700"
               >
                 <Image
-                  src={`https://images.unsplash.com/photo-${[
-                    '1562322140-8baeececf3df',
-                    '1522337660859-02fbefad1500',
-                    '1487412720507-e7ab37603c6f',
-                    '1516975080664-ed2fc6a32937'
-                  ][item-1]}?q=80&w=2069&auto=format&fit=crop`}
+                  src={[
+                    '/images/portfolio_1.png',
+                    '/images/service_skin.png',
+                    '/images/service_nails.png',
+                    '/images/service_hair.png'
+                  ][item-1]}
                   alt={`Portfolio ${item}`}
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-110"

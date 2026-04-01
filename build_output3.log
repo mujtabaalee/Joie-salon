@@ -1,0 +1,82 @@
+
+> joie-salon@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.35
+
+   Creating an optimized production build ...
+ ⚠ Compiled with warnings
+
+./src/components/Footer.tsx
+Attempted import error: 'Instagram' is not exported from '__barrel_optimize__?names=Facebook,Instagram,Mail,MapPin,Phone,Twitter!=!lucide-react' (imported as 'Instagram').
+
+Import trace for requested module:
+./src/components/Footer.tsx
+./src/app/page.tsx
+
+./src/components/Footer.tsx
+Attempted import error: 'Facebook' is not exported from '__barrel_optimize__?names=Facebook,Instagram,Mail,MapPin,Phone,Twitter!=!lucide-react' (imported as 'Facebook').
+
+Import trace for requested module:
+./src/components/Footer.tsx
+./src/app/page.tsx
+
+./src/components/Footer.tsx
+Attempted import error: 'Twitter' is not exported from '__barrel_optimize__?names=Facebook,Instagram,Mail,MapPin,Phone,Twitter!=!lucide-react' (imported as 'Twitter').
+
+Import trace for requested module:
+./src/components/Footer.tsx
+./src/app/page.tsx
+
+./src/components/SocialProof.tsx
+Attempted import error: 'Instagram' is not exported from '__barrel_optimize__?names=Instagram,Star!=!lucide-react' (imported as 'Instagram').
+
+Import trace for requested module:
+./src/components/SocialProof.tsx
+./src/app/page.tsx
+
+ ⚠ Compiled with warnings
+
+./src/components/Footer.tsx
+Attempted import error: 'Instagram' is not exported from '__barrel_optimize__?names=Facebook,Instagram,Mail,MapPin,Phone,Twitter!=!lucide-react' (imported as 'Instagram').
+
+Import trace for requested module:
+./src/components/Footer.tsx
+./src/app/page.tsx
+
+./src/components/Footer.tsx
+Attempted import error: 'Facebook' is not exported from '__barrel_optimize__?names=Facebook,Instagram,Mail,MapPin,Phone,Twitter!=!lucide-react' (imported as 'Facebook').
+
+Import trace for requested module:
+./src/components/Footer.tsx
+./src/app/page.tsx
+
+./src/components/Footer.tsx
+Attempted import error: 'Twitter' is not exported from '__barrel_optimize__?names=Facebook,Instagram,Mail,MapPin,Phone,Twitter!=!lucide-react' (imported as 'Twitter').
+
+Import trace for requested module:
+./src/components/Footer.tsx
+./src/app/page.tsx
+
+./src/components/SocialProof.tsx
+Attempted import error: 'Instagram' is not exported from '__barrel_optimize__?names=Instagram,Star!=!lucide-react' (imported as 'Instagram').
+
+Import trace for requested module:
+./src/components/SocialProof.tsx
+./src/app/page.tsx
+
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+Failed to compile.
+
+./src/components/Footer.tsx:4:10
+Type error: Module '"lucide-react"' has no exported member 'Instagram'.
+
+[0m [90m 2 |[39m[0m
+[0m [90m 3 |[39m [36mimport[39m { motion } [36mfrom[39m [32m"framer-motion"[39m[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 4 |[39m [36mimport[39m { [33mInstagram[39m[33m,[39m [33mFacebook[39m[33m,[39m [33mTwitter[39m[33m,[39m [33mMail[39m[33m,[39m [33mPhone[39m[33m,[39m [33mMapPin[39m } [36mfrom[39m [32m"lucide-react"[39m[33m;[39m[0m
+[0m [90m   |[39m          [31m[1m^[22m[39m[0m
+[0m [90m 5 |[39m[0m
+[0m [90m 6 |[39m [36mconst[39m [33mFooter[39m [33m=[39m () [33m=>[39m {[0m
+[0m [90m 7 |[39m   [36mreturn[39m ([0m
+Next.js build worker exited with code: 1 and signal: null
